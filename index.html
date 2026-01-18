@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShareHub - Global File Sharing Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-share-alt"></i>
+                <span>ShareHub</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#platform" class="nav-link">Platform</a>
+                <a href="#about" class="nav-link">About</a>
+                <button class="login-btn">Login</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Share Files Globally, Instantly</h1>
+            <p>Connect with users worldwide through our secure file-sharing platform with real-time messaging</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Start Sharing</button>
+                <button class="btn-secondary">Watch Demo</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-cards">
+                <div class="file-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <span>document.pdf</span>
+                </div>
+                <div class="file-card">
+                    <i class="fas fa-image"></i>
+                    <span>photo.jpg</span>
+                </div>
+                <div class="file-card">
+                    <i class="fas fa-video"></i>
+                    <span>video.mp4</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Powerful Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Upload and share files instantly with our optimized servers worldwide</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Private</h3>
+                    <p>End-to-end encryption ensures your files remain private and secure</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Real-time Chat</h3>
+                    <p>Communicate with users while sharing files, just like Telegram</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Access</h3>
+                    <p>Access your files from anywhere in the world, anytime</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Group Sharing</h3>
+                    <p>Create groups and channels for organized file sharing</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Cross-Platform</h3>
+                    <p>Works seamlessly on desktop, mobile, and tablet devices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Demo -->
+    <section id="platform" class="platform-demo">
+        <div class="container">
+            <h2>Experience the Platform</h2>
+            <div class="demo-container">
+                <div class="chat-interface">
+                    <div class="chat-header">
+                        <div class="chat-info">
+                            <div class="avatar"></div>
+                            <div class="user-info">
+                                <h4>Global Files Channel</h4>
+                                <span>1,234 members online</span>
+                            </div>
+                        </div>
+                        <div class="chat-actions">
+                            <i class="fas fa-search"></i>
+                            <i class="fas fa-ellipsis-v"></i>
+                        </div>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message">
+                            <div class="message-avatar"></div>
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="username">Alex Johnson</span>
+                                    <span class="timestamp">2:30 PM</span>
+                                </div>
+                                <div class="file-attachment">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <div class="file-info">
+                                        <span class="filename">Project_Report.pdf</span>
+                                        <span class="filesize">2.4 MB</span>
+                                    </div>
+                                    <button class="download-btn">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="message">
+                            <div class="message-avatar"></div>
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="username">Sarah Chen</span>
+                                    <span class="timestamp">2:32 PM</span>
+                                </div>
+                                <p>Thanks for sharing! This is exactly what I needed.</p>
+                            </div>
+                        </div>
+                        <div class="message own-message">
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="username">You</span>
+                                    <span class="timestamp">2:35 PM</span>
+                                </div>
+                                <div class="file-attachment">
+                                    <i class="fas fa-image"></i>
+                                    <div class="file-info">
+                                        <span class="filename">design_mockup.png</span>
+                                        <span class="filesize">1.8 MB</span>
+                                    </div>
+                                    <button class="download-btn">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <button class="attach-btn">
+                            <i class="fas fa-paperclip"></i>
+                        </button>
+                        <input type="text" placeholder="Type a message or drag files here...">
+                        <button class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>10M+</h3>
+                    <p>Files Shared</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500K+</h3>
+                    <p>Active Users</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99.9%</h3>
+                    <p>Uptime</p>
+                </div>
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Countries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Built for the Global Community</h2>
+                    <p>ShareHub revolutionizes file sharing by combining the simplicity of drag-and-drop uploads with the communication power of instant messaging. Our platform enables seamless collaboration across borders.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>No file size limits</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>Unlimited storage</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check"></i>
+                            <span>24/7 support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Start Sharing?</h2>
+            <p>Join millions of users who trust ShareHub for their file sharing needs</p>
+            <button class="btn-primary large">Get Started Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-share-alt"></i>
+                        <span>ShareHub</span>
+                    </div>
+                    <p>The world's most trusted file sharing platform</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ShareHub. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
